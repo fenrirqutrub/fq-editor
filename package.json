@@ -1,0 +1,61 @@
+{
+  "name": "fq-editor",
+  "version": "1.0.1",
+  "description": "A rich contenteditable editor for React with markdown shortcuts, code blocks, callouts, math (LaTeX), lists, and more.",
+  "keywords": [
+    "rich-text-editor",
+    "contenteditable",
+    "react-editor",
+    "markdown",
+    "latex",
+    "katex",
+    "code-highlight",
+    "callout",
+    "wysiwyg",
+    "bangla"
+  ],
+  "author": "Fenrir Qutrub fenrirqutrub@gmail.com",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fenrirqutrub/fq-editor"
+  },
+  "homepage": "https://github.com/fenrirqutrub/fq-editor#readme",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "vite build && tsc --emitDeclarationOnly --declaration --outDir dist/types",
+    "build:vite": "vite build",
+    "build:types": "tsc --emitDeclarationOnly --declaration --outDir dist",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-dom": ">=17.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "@vitejs/plugin-react": "^4.0.0",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0",
+    "vite-plugin-dts": "^3.0.0"
+  },
+  "optionalDependencies": {
+    "katex": "^0.16.0"
+  }
+}
